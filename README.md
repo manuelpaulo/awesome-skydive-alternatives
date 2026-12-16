@@ -143,6 +143,7 @@ Every repository found under the [`skydive-alternative`](https://github.com/topi
 | [owainlewis/skyfall](https://github.com/owainlewis/skyfall) | 2 | Swift | Open-source voice control for macOS. A lightweight Skydive alternative with on-device dictation, instant commands and OpenAI Codex computer use. |
 | [nanfengy/Swoop](https://github.com/nanfengy/Swoop) | 2 | Rust | Open-source Skydive alternative for Windows. 中文语音操作、后台口令和 Codex 录屏交办。Built with Rust. |
 | [kabudu/notdot](https://github.com/kabudu/notdot) | 2 | Rust | Voice companion for your desktop built for the ChatGPT Codex app: wake word, animated orb, replies aloud (voice layer, not a screen-clicking agent). |
+| [getyak/tapacross](https://github.com/getyak/tapacross) | 1 | Rust + Swift | Voice-driven open-source controller for the current Mac window, browser, and a USB-connected iPhone via iPhone Use/WDA. Local SenseVoice + Qwen3 routing, Codex planner, verified launches and draft-only replies. |
 | [iamtahiralvi/DeskPilot](https://github.com/iamtahiralvi/DeskPilot) | 1 | Python | Low-token Windows computer-use MCP server for Claude, Codex, Cursor & any MCP agent. Text-first screen reading, one-display control, ask-first permissions, Pause/Stop anytime. |
 | [ramitbuilds/OpenSkydive](https://github.com/ramitbuilds/OpenSkydive) | 1 | Python | The open source alternative to OpenAI's Skydive works cross-platform on macOS, Windows and Linux. Control your desktop by voice or text. |
 | [gasxchenzho/kestrel](https://github.com/gasxchenzho/kestrel) | 1 | Swift | The best open-source alternative to OpenAI Skydive: a native macOS voice and screen agent (computer use) for any model — Claude, OpenAI, Gemini, Qwen, local models, or your Chat… |
@@ -243,4 +244,3 @@ Open a pull request to add a project, correct a cell, or update stars. Keep entr
 ## License
 
 MIT for this list's text and data. Project names, logos and screenshots belong to their respective authors.
-
