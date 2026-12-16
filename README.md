@@ -207,6 +207,7 @@ Every repository found under the [`skydive-alternative`](https://github.com/topi
 | [duggal1/Flash](https://github.com/duggal1/Flash) | 0 | — | The world's smallest, most accurate, and most capable Skydive alternative. Built for real professional work by someone frustrated with half-baked Skydive clones |
 | [priyanshusaini105/paraglide](https://github.com/priyanshusaini105/paraglide) | 0 | Rust | Open-source OpenAI Skydive alternative for Linux and Windows: talk, and your computer does it. Voice computer-use agent in Rust, local Whisper speech-to-text. |
 | [cianmag/scubadive](https://github.com/cianmag/scubadive) | 0 | — | Ultra-lightweight (~150 MB RAM), voice-first Windows OS orchestrator and open-source Skydive alternative. Sub-150ms streaming voice, pure-vision GUI clicking, and silent backgro… |
+| [lancelin111/open-skydive](https://github.com/lancelin111/open-skydive) | 0 | Swift | Sub-100ms macOS real-time computer-use stack: Skydive-style cloud engine (Shadow KV + Micro-DSL + Guardian) + hardened Freefall native Swift client + local voice & MCP server. |
 
 ## Related: clients, companions & lists
 
