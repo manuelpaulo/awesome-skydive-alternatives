@@ -357,6 +357,7 @@ Every repository found under the [`skydive-alternative`](https://github.com/topi
 - [Wangnov/skydive-cli](https://github.com/Wangnov/skydive-cli) — unofficial CLI/skill to drive Skydive itself on macOS.
 - [kisara115522/Skydive-Mobile](https://github.com/kisara115522/Skydive-Mobile) — Android companion to view/control a Mac running Skydive.
 - [sleep2agi/Awesome-SkyDive](https://github.com/sleep2agi/Awesome-SkyDive) — another curated list (English/中文), organised by architecture: dual-brain agents, cross-platform clients, fully local runtimes, native Rust/Swift/Go, MCP/robotics; also covers benchmarks (OSWorld, ScreenSpot) and deep-dive articles.
+- [Undermove/meridian-browser](https://github.com/Undermove/meridian-browser) — Meridian, an MIT-licensed Chromium browser for macOS and Windows with Space Dive built in (macOS, Apple Silicon): press ⌃⌥Space and say what to do in any Mac app. Your own AI plans the steps and [Dexter-1](https://github.com/Steelman-Labs/open-skydive) clicks on-device; it asks before sending, deleting or buying, and moving the mouse or pressing Esc twice stops it. Disclosure: I build Meridian.
 - [phy17/RoboSky](https://github.com/phy17/RoboSky) — streaming multimodal harness for robotics, inspired by Skydive/Opensky.
 
 - [LambdaHumanoid/Awesome-skydive-robotics](https://github.com/LambdaHumanoid/Awesome-skydive-robotics) — collection of experiments, demos and benchmarks on Skydive-style computer use for embodied AI / robotics.
