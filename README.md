@@ -4,9 +4,9 @@
 
 OpenAI's [Skydive](https://openai.com/index/meet-skydive/) (announced 14 December 2026) is a real-time computer-use interface inside ChatGPT for macOS: it streams your screen and voice, clicks and types while you talk, annotates what it sees, pauses before sensitive actions, and hands control back the moment you interrupt. It is closed-source, macOS-only, and limited to paid plans (with regional restrictions).
 
-Within 48 hours, dozens of open-source alternatives appeared — and they kept coming. This page indexes 257 of them and compares the 29 serious contenders — platforms, models, local/offline support, install route, safety controls and maturity — so you can pick one without opening 50 tabs.
+Within 48 hours, dozens of open-source alternatives appeared — and they kept coming. This page indexes 258 of them and compares the 29 serious contenders — platforms, models, local/offline support, install route, safety controls and maturity — so you can pick one without opening 50 tabs.
 
-> Independent list. Not affiliated with OpenAI. “Skydive” is used only to identify the product these projects respond to. Star counts checked 18 December 2026 (localdive, SkyBridge and Jonathan refreshed 21 December 2026) and move fast; speed/latency numbers are developer claims measured on different hardware, not independent benchmarks.
+> Independent list. Not affiliated with OpenAI. “Skydive” is used only to identify the product these projects respond to. Star counts checked 18 December 2026 (localdive, SkyBridge and Jonathan refreshed and Kalino added 21 December 2026) and move fast; speed/latency numbers are developer claims measured on different hardware, not independent benchmarks.
 
 ## In plain words
 
@@ -88,7 +88,7 @@ Images are hotlinked from each project's own repository and remain © their auth
 
 ## Full index
 
-Every repository found under the [`skydive-alternative`](https://github.com/topics/skydive-alternative), [`openai-skydive`](https://github.com/topics/openai-skydive), [`skydive`](https://github.com/topics/skydive), [`open-skydive`](https://github.com/topics/open-skydive) and [`openai-skydive-alternative`](https://github.com/topics/openai-skydive-alternative) topics, plus name/description search for “alternative to OpenAI Skydive” and “Skydive alternative”, deduplicated and sorted by stars (18 December 2026). **257 repositories indexed.** Inclusion is not endorsement; the long tail includes experiments, companions, clients and lists, marked where obvious. Forks, empty placeholders, install mirrors and verbatim copies are excluded; name-search-only finds below 2 stars are left out to keep the long tail readable.
+Every repository found under the [`skydive-alternative`](https://github.com/topics/skydive-alternative), [`openai-skydive`](https://github.com/topics/openai-skydive), [`skydive`](https://github.com/topics/skydive), [`open-skydive`](https://github.com/topics/open-skydive) and [`openai-skydive-alternative`](https://github.com/topics/openai-skydive-alternative) topics, plus name/description search for “alternative to OpenAI Skydive” and “Skydive alternative”, deduplicated and sorted by stars (18 December 2026). **258 repositories indexed.** Inclusion is not endorsement; the long tail includes experiments, companions, clients and lists, marked where obvious. Forks, empty placeholders, install mirrors and verbatim copies are excluded; name-search-only finds below 2 stars are left out to keep the long tail readable.
 
 | Repository | Stars | Language | Description |
 |---|---:|---|---|
@@ -223,6 +223,7 @@ Every repository found under the [`skydive-alternative`](https://github.com/topi
 | [51bodila/skydive_tv](https://github.com/51bodila/skydive_tv) | 2 | Python | — |
 | [Aadhihub/wingmate](https://github.com/Aadhihub/wingmate) | 2 | JavaScript | Open-source Windows and Mac alternative to OpenAI Skydive: steer your desktop with speech, text and live annotations |
 | [Amixx/opendive](https://github.com/Amixx/opendive) | 2 | Python | Open-source, local-first voice computer-use agent for macOS: screen understanding, accessibility grounding and local VLMs on Apple Silicon. |
+| [anycua/kalino](https://github.com/anycua/kalino) | 2 | Python | Control macOS or Linux (X11) by voice and change instructions while a task runs. Speech recognition runs locally. Use a hosted model or self-host Qwen4. |
 | [Aryan418-dev/opendive](https://github.com/Aryan418-dev/opendive) | 2 | Python | OpenDive: control your desktop by voice or text. A voice and screen agent for macOS, Windows and Linux. |
 | [atsicadellianef-hub/freefall-windows](https://github.com/atsicadellianef-hub/freefall-windows) | 2 | Python | Open-source Windows 10/11 (+ macOS) alternative to OpenAI Skydive — model-agnostic streaming computer-use agent with Win32 SendInput, UIA, Esc x2 killswitch, floating companion bar & MCP… |
 | [AZERDSQ131/Open-Skydive](https://github.com/AZERDSQ131/Open-Skydive) | 2 | TypeScript | Open-Skydive — local-first voice + computer-use agent backend on Mistral Large 4: always-on Voxtral transcription, Omarchy CLI commands, cua-driver computer use, HUD pill, git workspaces… |
@@ -380,7 +381,7 @@ Benchmarks referenced by these projects: [OSWorld](https://os-world.github.io/) 
 
 ## Methodology & honesty notes
 
-- Sources: GitHub topics `skydive-alternative` (93 repos), `openai-skydive` (59), `skydive` (181), `open-skydive` (7) and `openai-skydive-alternative` (14), plus name/description search (“alternative to OpenAI Skydive”, “Skydive alternative”, “OpenAI Skydive”, and skydive/opendive/freefall in name since 14 December 2026), checked 18 December 2026, plus OpenGCUA/SkyBridge and SiddharthDevmurari/Jonathan added via pull requests on 21 December 2026. After deduplication and excluding forks, empty placeholders, install mirrors, verbatim copies, unrelated parachuting/networking projects and name-search-only finds below 2 stars, 257 repositories are indexed and 29 compared in detail. Manual entries (e.g. TipTour, kabudu/notdot) are preserved across updates; renamed repositories are followed to their new names and deleted ones removed.
+- Sources: GitHub topics `skydive-alternative` (93 repos), `openai-skydive` (59), `skydive` (181), `open-skydive` (7) and `openai-skydive-alternative` (14), plus name/description search (“alternative to OpenAI Skydive”, “Skydive alternative”, “OpenAI Skydive”, and skydive/opendive/freefall in name since 14 December 2026), checked 18 December 2026, plus OpenGCUA/SkyBridge, SiddharthDevmurari/Jonathan and anycua/kalino added via pull requests on 21 December 2026. After deduplication and excluding forks, empty placeholders, install mirrors, verbatim copies, unrelated parachuting/networking projects and name-search-only finds below 2 stars, 258 repositories are indexed and 29 compared in detail. Manual entries (e.g. TipTour, kabudu/notdot) are preserved across updates; renamed repositories are followed to their new names and deleted ones removed.
 - The comparison table covers the projects with the most stars, working downloads/demos, or a distinct approach (fully local, Wayland-native, bring-your-own-agent). Features are summarised from each project's own README/description — **not independently tested**. Claims like “<6 ms capture” or “42 ms reflexes” are the developers'.
 - Anil-matcha/open-skydive's repository predates Skydive (created 2023); its star count is not comparable with projects created after 14 December 2026.
 - Several projects share names (Freefall, OpenSky, OpenDive, OpenSkydive). Always check the owner in the URL.
