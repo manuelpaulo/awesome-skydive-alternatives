@@ -364,6 +364,7 @@ Every repository found under the [`skydive-alternative`](https://github.com/topi
 - [Ruiqi-Yan/Awesome-Skydive](https://github.com/Ruiqi-Yan/Awesome-Skydive) — another curated list of Skydive-related resources.
 - [BobQC/Awesome-Skydive-Robotics](https://github.com/BobQC/Awesome-Skydive-Robotics) — curated guide to OpenAI Skydive for robot manipulation, with benchmarks and demos.
 - [Samraaj/Pocketdive](https://github.com/Samraaj/Pocketdive) — phone-browser companion: see your Mac's screens and talk to Skydive from your phone.
+- [torreyleonard/starkmode](https://github.com/torreyleonard/starkmode) — iPhone companion for ChatGPT Skydive on Mac. View the desktop on the phone or USB-C display glasses and send voice commands over Tailscale.
 - [molly554/whiteboard-ai-tutor](https://github.com/molly554/whiteboard-ai-tutor) — whiteboard AI tutor that draws while it explains, Skydive-style annotation applied to teaching.
 
 ## Architecture patterns worth knowing
