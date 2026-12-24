@@ -478,6 +478,7 @@ Every repository found under the [`skydive-alternative`](https://github.com/topi
 | [ergini/spotter](https://github.com/ergini/spotter) | 0 | JavaScript | Stuck in an app? Spotter rings the next thing to press. An open-source Skydive alternative for Mac, Windows, Linux and the browser. You pick who clicks. |
 | [erossx/computer-use-voice-remote](https://github.com/erossx/computer-use-voice-remote) | 0 | Swift | Airo is an open-source Mac and iPhone voice remote for OpenAI’s Skydive. Use AirPods or your iPhone. Notarized Mac download available. Free App Store release planned. |
 | [fabaor/skybridge](https://github.com/fabaor/skybridge) | 0 | — | Open-source voice, Chrome & macOS control for AI agents — an open Skydive alternative for macOS, made in Brazil |
+| [faysaliteng/swoopdive](https://github.com/faysaliteng/swoopdive) | 0 | JavaScript | Desktop agent for macOS and Windows, by voice or text. Works with Claude through MCP, OpenAI, Gemini, OpenAI- or Anthropic-compatible services, or local models. Installers not signed yet. MIT. |
 | [forkbeard-labs/Scubadive](https://github.com/forkbeard-labs/Scubadive) | 0 | Python | — |
 | [fountainnnnn/FountainDive](https://github.com/fountainnnnn/FountainDive) | 0 | Rust | Open-source OpenAI Skydive alternative for macOS: a voice and screen AI agent that operates your apps. Built for OpenRouter, with local speech recognition. |
 | [fountainnnnn/homebrew-tap](https://github.com/fountainnnnn/homebrew-tap) | 0 | Ruby | Homebrew tap for FountainDive, the open-source Skydive alternative for macOS |
