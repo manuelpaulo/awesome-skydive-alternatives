@@ -84,6 +84,10 @@ Within 48 hours, dozens of open-source alternatives appeared — and they kept c
 |---|---|---|
 | <img src="https://raw.githubusercontent.com/nafisfaysal/OpenSkydive/main/docs/visuals/canopy-light.jpg" height="210" alt="OpenSkydive canopy"> | <img src="https://raw.githubusercontent.com/BOT-HARI-01/opendive/main/docs/demo/opendive-demo.jpg" height="210" alt="Opendive demo"> | <img src="https://raw.githubusercontent.com/UllrAI/OpenSkydive/main/docs/assets/guide.webp" height="210" alt="UllrAI OpenSkydive guide"> |
 
+| SkyTux |
+|---|
+| <img src="https://raw.githubusercontent.com/Yusuf-Yonturk/skytux/main/docs/demo.gif" height="210" alt="SkyTux demo: Claude Code drawing a landscape in Affinity on KDE Plasma"> |
+
 Images are hotlinked from each project's own repository and remain © their authors; see each repo for license terms.
 
 ## How to choose
