@@ -805,6 +805,7 @@ Every repository found under the [`skydive-alternative`](https://github.com/topi
 
 - [LambdaHumanoid/Awesome-skydive-robotics](https://github.com/LambdaHumanoid/Awesome-skydive-robotics) — collection of experiments, demos and benchmarks on Skydive-style computer use for embodied AI / robotics.
 - [Wanli-Lee/awesome-skydive](https://github.com/Wanli-Lee/awesome-skydive) — community collection of real-world OpenAI Skydive use cases, videos and firsthand reports.
+- [monlex13/desk-pick-three](https://github.com/monlex13/desk-pick-three) - filter 20 desktop assistants by operating system, offline support and voice or text input. I maintain this picker.
 - [Ruiqi-Yan/Awesome-Skydive](https://github.com/Ruiqi-Yan/Awesome-Skydive) — another curated list of Skydive-related resources.
 - [BobQC/Awesome-Skydive-Robotics](https://github.com/BobQC/Awesome-Skydive-Robotics) — curated guide to OpenAI Skydive for robot manipulation, with benchmarks and demos.
 - [Samraaj/Pocketdive](https://github.com/Samraaj/Pocketdive) — phone-browser companion: see your Mac's screens and talk to Skydive from your phone.
